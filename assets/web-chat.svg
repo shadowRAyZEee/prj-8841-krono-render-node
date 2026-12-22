@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420">
+  <defs>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#544973"/><stop offset=".5" stop-color="#2a2441"/><stop offset="1" stop-color="#171528"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".5" y2="1">
+      <stop stop-color="#f8eeff"/><stop offset=".6" stop-color="#967adf"/><stop offset="1" stop-color="#514185"/>
+    </linearGradient>
+    <linearGradient id="violet" x2=".3" y2="1">
+      <stop stop-color="#e0cdff"/><stop offset=".42" stop-color="#ae89ff"/><stop offset="1" stop-color="#6742cf"/>
+    </linearGradient>
+    <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+      <feDropShadow dx="0" dy="13" stdDeviation="11" flood-color="#10082e" flood-opacity=".56"/>
+    </filter>
+  </defs>
+  <g transform="rotate(-8 260 210)" filter="url(#shadow)">
+    <rect x="52" y="77" width="394" height="260" rx="24" fill="#453387" stroke="#8060ce"/>
+    <rect x="52" y="70" width="394" height="260" rx="24" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5"/>
+    <path d="M53 114H445" stroke="#bca7ff" opacity=".3"/>
+    <g fill="#e1d3ff"><circle cx="79" cy="93" r="5"/><circle cx="96" cy="93" r="5" opacity=".68"/><circle cx="113" cy="93" r="5" opacity=".38"/></g>
+    <rect x="158" y="85" width="182" height="16" rx="8" fill="#10091e" opacity=".32"/>
+    <g stroke-linecap="round">
+      <path d="M91 165h128M91 191h91" stroke="#eee9ff" stroke-width="15"/>
+      <path d="M88 222h133M88 236h99" stroke="#aca2cc" stroke-width="6"/>
+    </g>
+    <rect x="85" y="262" width="101" height="34" rx="10" fill="url(#violet)"/>
+    <path d="M124 279h22m-8-8 8 8-8 8" fill="none" stroke="#241640" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="258" y="143" width="157" height="153" rx="17" fill="#9d79fa" opacity=".19"/>
+    <circle cx="302" cy="184" r="17" fill="#d2bbff"/>
+    <path d="M258 263l45-47q6-6 12 0l19 18 42-49q5-6 12 0l27 30v64q0 17-17 17H275q-17 0-17-17Z" fill="url(#violet)"/>
+  </g>
+  <g fill="#5737a7" transform="translate(356 203) rotate(9 80 67)" filter="url(#shadow)">
+    <path id="bubble" d="M42 0h84q41 0 41 41v46q0 40-41 40H78l-36 26q-8 6-7-5l3-21Q0 125 0 87V41Q0 0 42 0Z" fill="inherit" transform="translate(0 6)"/>
+    <use href="#bubble" y="-6" fill="url(#violet)" stroke="url(#rim)" stroke-width="3" style="fill:url(#violet)"/>
+    <path d="M39 61 123 26Q131 23 129 33L114 102Q113 109 106 105L74 82Q69 78 75 73L109 43 63 72 40 65Q35 63 39 61" fill="white"/>
+  </g>
+  <path d="M202 277l55 29-24 5 13 24-13 7-13-25-15 17Z" stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#161126" filter="url(#shadow)"/>
+</svg>
+

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 346">
+<rect width="600" height="346" fill="#e6ebe7"/>
+<path fill="#bcdfc6" d="M0 0H238V154H0zM505 240H600V346H505z"/>
+<path d="M-10 280Q160 337 300 298T610 315" fill="none" stroke="#abdcec" stroke-width="42"/>
+<g fill="#cbd6d1">
+<path d="M300 24h112v30H300zM300 69h36v53h-36zM454 8h92v110h-25V40h-67zM301 200h66v42h-66zM395 198h81v42h-81zM24 200h165v33H24z"/>
+</g>
+<path d="M-10 166H610M245-5V350M446-5V166M528 167v75" fill="none" stroke="#fff" stroke-width="43"/>
+<g font-family="Arial,sans-serif" font-size="21" fill="#365751">
+<text x="54" y="69">Сквер</text><text x="22" y="132">Остановка</text>
+<text x="324" y="169">ул. Тихой Росы</text>
+<text x="450" y="83" fill="#00685a" font-weight="bold">Мята</text>
+<text x="284" y="329" font-size="17">Вымышленная схема</text>
+</g>
+<path d="M78 177H398V137" fill="none" stroke="#007867" stroke-width="6" stroke-dasharray="9 6"/>
+<circle cx="78" cy="177" r="10" stroke="#007867" stroke-width="5" fill="#fff"/>
+<path fill="#007867" d="M398 144Q362 104 362 83a36 36 0 1 1 72 0Q434 104 398 144"/>
+<text x="398" y="92" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold" font-size="25">12</text>
+</svg>

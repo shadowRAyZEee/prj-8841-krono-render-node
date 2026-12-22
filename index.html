@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рустам - Партфолио</title>
+  <meta name="description" content="Портфолио Рустама. Лендинги, Telegram-боты и приложения для бизнеса.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body id="about">
+<header>
+  <div class="wrap bar">
+    <div class="brand">Рустам — разработка сайтов</div>
+    <button id="theme" aria-label="Сменить тему" title="Сменить тему">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <h1>Делаю лендинги, Telegram-ботов <i>и мини-приложения</i> <span>для вашего бизнеса</span></h1>
+    <a class="cta" href="#works">Смотреть работы ↓</a>
+  </section>
+  <section id="works">
+    <div class="wrap">
+      <div class="heading">
+        <h2>Мои работы</h2>
+        <div class="switch" role="group" aria-label="Вид работ">
+          <button aria-label="Сетка" aria-pressed="true" data-view="grid"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
+          <button aria-label="Список" aria-pressed="false" data-view="list"><svg viewBox="0 0 24 24"><path d="M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13"/></svg></button>
+        </div>
+      </div>
+      <p class="note">Все работы — примеры, не итоговые варианты. Каждый сайт я делаю под желания клиента.</p>
+      <iframe src="works.html" title="Витрина работ"></iframe>
+    </div>
+  </section>
+</main>
+<dialog aria-labelledby="title">
+  <form method="dialog"><button aria-label="Закрыть">×</button></form>
+  <h2 id="title"></h2>
+  <p></p>
+  <img alt="">
+</dialog>
+</body>
+</html>

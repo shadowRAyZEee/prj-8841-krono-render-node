@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Сдвиг — пример, не итоговый вариант</title>
+  <style>
+    *{box-sizing:border-box}
+    body,h1,h2,p,figure{margin:0}
+    body{font:18px/1.45 Arial,sans-serif}
+    aside{position:sticky;top:0;z-index:10;text-align:center;padding:7px;background:#1a1918;color:white;font:14px/1.4 Arial}
+    html{scroll-padding-top:42px}
+    a{color:inherit;text-underline-offset:5px}
+    footer{padding:30px 5%;font:15px/1.6 Arial;text-align:center}
+    
+body{background:#ffdf29;color:#131211}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 4%;border-bottom:2px solid;font-weight:bold}
+header b{font-size:26px;letter-spacing:-.08em}
+section{text-align:center;overflow:hidden}
+h1{font:bold 13.8vw/1 Arial;letter-spacing:-.085em;margin:2.5vw 0 1vw}
+section p{font-size:clamp(17px,2vw,28px);padding:0 6%}
+.wall{margin:5vw auto -4vw;display:flex;justify-content:center;align-items:center}
+.wall div{width:26vw;height:34vw;overflow:hidden;box-shadow:0 0 20px #0003}
+.a{transform:rotate(-12deg);background:#ff5a37;font:italic bold 11vw/.9 Georgia;letter-spacing:-.12em}
+.a i{display:block;height:10vw;background:repeating-linear-gradient(45deg,black 0 6px,transparent 6px 12px)}
+.b{background:#332ad9;color:white;font:bold 24vw/1 Georgia;transform:rotate(4deg);z-index:1}
+.b span{display:block;font:bold 3vw Arial}
+.c{background:#ffadd9;font:bold 8.6vw/.85 Arial;letter-spacing:-.09em;transform:rotate(13deg)}
+.c i{display:block;margin:auto;width:20vw;height:20vw;border-radius:50%;background:repeating-conic-gradient(#101010 0 10deg,transparent 10deg 20deg)}
+#course{background:#fffaf0;padding:6vw 10%}
+h2{font-size:clamp(31px,5vw,81px);letter-spacing:-.055em;margin-bottom:3vw}
+details{border-top:2px solid;padding:20px 0}
+summary{cursor:pointer;list-style:none;font-size:clamp(19px,2.4vw,36px);font-weight:bold}
+summary:after{content:'+';float:right}
+details[open] summary:after{content:'−'}
+.fee{padding:4vw 6%;font-size:clamp(20px,4vw,68px);font-weight:bold;letter-spacing:-.05em}
+@media(max-width:640px){header span{display:none}.wall{margin-top:12vw}h1{margin-top:10vw}}
+
+  </style>
+</head>
+<body>
+  <aside>Пример сайта · Не итоговый вариант</aside>
+  
+<header><b>СДВИГ ↗</b> <span>Онлайн-школа дизайна</span><a href="#course">Программа ↓</a></header>
+<main>
+<section>
+  <h1>Плакат с нуля</h1>
+  <p>За четыре недели соберёте серию афиш в Figma</p>
+  <div class="wall" aria-hidden="true">
+    <div class="a">ритм<i></i>ритм</div>
+    <div class="b">Ш<span>ШУМ / 24.08</span></div>
+    <div class="c">КЛУБ<br>ЗВУК<i></i></div>
+  </div>
+</section>
+<div id="course">
+  <h2>Учимся на практике</h2>
+  <details open><summary>01 &nbsp; Композиция</summary>Строим сетку, выбираем формат и распределяем акценты на листе.</details>
+  <details><summary>02 &nbsp; Шрифт</summary>Создаём афишу, используя только буквы и цифры.</details>
+  <details><summary>03 &nbsp; Цвет</summary>Проверяем контраст и готовим двухцветный плакат.</details>
+  <details><summary>04 &nbsp; Серия</summary>Объединяем афиши в серию и готовим файлы к печати.</details>
+</div>
+<section class="fee">8 встреч &nbsp; / &nbsp; 12 мест &nbsp; / &nbsp; 18 000 ₽</section>
+</main>
+  <footer>Сдвиг · hello@school.example<br>Пример, не итоговый вариант. Все сведения и контакты вымышлены.</footer>
+</body>
+</html>
